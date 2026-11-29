@@ -21,6 +21,7 @@ modules are not specifications at all: `x11` is the X11 protocol's byte layer, a
 | [`mimeapps`](mimeapps.md) | [MIME Applications Associations](https://specifications.freedesktop.org/mime-apps-spec/latest/) | Default application + ordered candidates for a MIME type. |
 | [`menu`](menu.md) | [Desktop Menu](https://specifications.freedesktop.org/menu-spec/latest/) | Turn `applications.menu` XML into a categorized tree of app entries. |
 | [`notifications`](notifications.md) | [Desktop Notifications](https://specifications.freedesktop.org/notification-spec/latest/) | The `org.freedesktop.Notifications` D-Bus service side. |
+| [`gvfs`](gvfs.md) | *(not a spec — gvfs D-Bus API)* | Mount SMB and WebDAV locations in the GNOME session, and unmount them. |
 | [`logind`](logind.md) | [org.freedesktop.login1](https://www.freedesktop.org/software/systemd/man/latest/org.freedesktop.login1.html) | Watch session lock/unlock, sleep/resume and shutdown from systemd-logind. |
 | [`secretservice`](secretservice.md) | [Secret Service](https://specifications.freedesktop.org/secret-service-spec/latest/) | Store and read secrets where the desktop already keeps them (GNOME Keyring, KWallet). |
 | [`screencast`](screencast.md) | *(not a spec — X11)* | Capture the pixels of displays and windows. Wayland is not implemented, and says so. |
